@@ -1,16 +1,40 @@
-## Hi there 👋
+# 🚀 Aldo Hernández — Portfolio
 
-<!--
-**Aldohdezco/Aldohdezco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my personal portfolio.
 
-Here are some ideas to get you started:
+This website was built to showcase my projects, experience, and software development skills, mainly focused on web development, backend systems, and modern applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Git & GitHub
+
+---
+
+## 📂 Content
+
+Inside this portfolio you will find:
+
+- Personal projects
+- Academic experience
+- Technologies I work with
+- Contact information
+- Downloadable CV
+
+---
+
+## 🌐 Website
+
+```bash
+https://aldohdezco.dev
+```
+
+## Contact
+  - GitHub: https://github.com/Aldohdezco
+  - LinkedIn: https://www.linkedin.com/in/hernandez-cordova-aldo-9b2985282/
+
