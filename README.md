@@ -1,4 +1,4 @@
-# 🚀 Aldo Hernández — Portfolio
+# Aldo Hernández — Portfolio
 
 Welcome to my personal portfolio.
 
@@ -15,19 +15,6 @@ This website was built to showcase my projects, experience, and software develop
 - Git & GitHub
 
 ---
-
-## 📂 Content
-
-Inside this portfolio you will find:
-
-- Personal projects
-- Academic experience
-- Technologies I work with
-- Contact information
-- Downloadable CV
-
----
-
 ## 🌐 Website
 
 ```bash
