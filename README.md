@@ -6,19 +6,21 @@ This website was built to showcase my projects, experience, and software develop
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Next.js
 - React
+- Angular
 - TypeScript
 - Tailwind CSS
+- JavaScript
 - Git & GitHub
 
 ---
-## 🌐 Website
+## Website
 
 ```bash
-https://aldohdezco.dev
+https://aldohc.me
 ```
 
 ## Contact
