@@ -19,9 +19,8 @@ This website was built to showcase my projects, experience, and software develop
 ---
 ## Website
 
-```bash
 https://aldohc.me
-```
+
 
 ## Contact
   - GitHub: https://github.com/Aldohdezco
